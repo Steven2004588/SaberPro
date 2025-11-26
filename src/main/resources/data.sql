@@ -1,0 +1,88 @@
+INSERT INTO usuarios (tdoc, numdoc, papellido, sapellido, pnomb, snomb, correo, password, telefono, rol, registro)
+VALUES 
+('CC', '1102635045', 'Jaimes', 'Rueda', 'Keyner', 'Santiago', 'kjaimes@uts.edu.co', '12345', '3184126933', 'ADMIN', NULL),
+('CC', '1102634429', 'Jaimes', 'Rueda', 'Nixon', 'Steven', 'nsjaimes@uts.edu.co', '12345', '3165887945', 'COORDINADOR', NULL),
+('CC', '1102835091', 'Barbosa', 'Quintero', 'Juan', 'David', 'jdavid@uts.edu.co', '12345', '3174528096', 'ALUMNO', 'EK20183007722'),
+('CC', '1032547682', 'Quintero', 'Ortiz', 'Sol', 'Dayana', 'soldayana@uts.edu.co', '12345', '3186904732', 'ALUMNO', 'EK20183140703'),
+
+-- 👉 DESDE AQUÍ VAN LOS 34 QUE ME PEDISTE (IDs desde 5)
+('CC','1145879023','Parra','Flores','Oscar','Felipe','ofelipe@uts.edu.co','12345','3158742093','ALUMNO','EK20183040545'),
+('CC','1008735416','Anaya','Martínez','Jennifer','Gabriela','jgabriela@uts.edu.co','12345','3139057462','ALUMNO','EK20183025381'),
+('CC','1092453708','Flor','Suárez','María','Gabriela','mgsuarez@uts.edu.co','12345','3167420589','ALUMNO','EK20183025335'),
+('CC','1129384570','García','Salón','Julian','Andrés','jandres@uts.edu.co','12345','3205841937','ALUMNO','EK20183122648'),
+('CC','1085473296','Manosalva','Herrera','Danna','Julieth','dannaj@uts.edu.co','12345','3219708456','ALUMNO','EK20183064605'),
+('CC','1019823457','Mendoza','Ortiz','Nicolás','David','nicolasd@uts.edu.co','12345','3226489703','ALUMNO','EK20183187351'),
+('CC','1132748590','Beltrán','Delgado','Stefanny','Michell','smichell@uts.edu.co','12345','3107953248','ALUMNO','EK20183233820'),
+('CC','1109753248','Santamaría','Lupe','María','Andrea','mariaandrea@uts.edu.co','12345','3116829475','ALUMNO','EK20183030016'),
+('CC','1024683597','Sánchez','Romero','Edwin','Josué','ejosue@uts.edu.co','12345','3125079843','ALUMNO','EK20183047073'),
+('CC','1150934728','Romero','Afanador','Edgar','Fabián','efabian@uts.edu.co','12345','3148762095','ALUMNO','EK20183236451'),
+('CC','1098765423','Luna','Morales','Laura','Valentina','lauvalen@uts.edu.co','12345','3194758206','ALUMNO','EK20183041714'),
+('CC','1112409765','Triana','Bravo','Nayariht','Juliana','njuliana@uts.edu.co','12345','3176084923','ALUMNO','EK20183187801'),
+('CC','1045932871','Suárez','Patiño','Jhoan','Felipe','jhoanf@uts.edu.co','12345','3183475609','ALUMNO','EK20183176566'),
+('CC','1127409853','García','Suárez','Karen','Daniela','karenda@uts.edu.co','12345','3169208745','ALUMNO','EK20183204427'),
+('CC','1063829475','Pinzón','Solano','Edwin','David','edwindavid@uts.edu.co','12345','3156087942','ALUMNO','EK20183196280'),
+('CC','1105902387','Jaimes','Rueda','Nixon','Steven','nsjaimes@uts.edu.co','12345','3137409856','ALUMNO','EK20183173799'),
+('CC','1039827546','Niño','Rico','Jhonathan','Alexander','jalexander@uts.edu.co','12345','3209471853','ALUMNO','EK20183009565'),
+('CC','1142039875','Fabián','Orozco','Wilson','Farid','wilsonf@uts.edu.co','12345','3215834079','ALUMNO','EK20183117756'),
+('CC','1007623498','Hernández','Martínez','Laura','Julissa','laujuli@uts.edu.co','12345','3224793058','ALUMNO','EK20183044579'),
+('CC','1083927451','Larios','Macareo','Karen','Lorena','klorena@uts.edu.co','12345','3106935784','ALUMNO','EK20183045760'),
+('CC','1119834275','Calderón','Duarte','Hernesto','David','hernestoda@uts.edu.co','12345','3119407856','ALUMNO','EK20183034044'),
+('CC','1056782943','Villarreal','Rueda','Oscar','Iván','oscarivan@uts.edu.co','12345','3128745039','ALUMNO','EK20183041521'),
+('CC','1139057246','Restrepo','García','María','Andrea','mandrea@uts.edu.co','12345','3145098276','ALUMNO','EK20183027436'),
+('CC','1093408752','Cáceres','Villamizar','Katherin','Daniela','katherind@uts.edu.co','12345','3196842057','ALUMNO','EK20183031592'),
+('CC','1125873094','Tabares','Ortiz','Oscar','Felipe','osfelipe@uts.edu.co','12345','3172958406','ALUMNO','EK20183004153'),
+('CC','1074028593','Naranjo','Peña','Maira','Alejandra','mairaale@uts.edu.co','12345','3187609452','ALUMNO','EK20183030783'),
+('CC','1049283765','Prada','Prada','Karen','Juliana','kajuli@uts.edu.co','12345','3168405927','ALUMNO','EK20183024754'),
+('CC','1153820749','Vargas','Jaimes','William','Andrés','williama@uts.edu.co','12345','3157034982','ALUMNO','EK20183186200'),
+('CC','1087659432','Torres','Prada','Duiyil','Andrés','dandres@uts.edu.co','12345','3135879402','ALUMNO','EK20183182410'),
+('CC','1102948756','Ortiz','Prada','Isabella','Carolina','isacarolina@uts.edu.co','12345','3208357496','ALUMNO','EK20183213735'),
+('CC','1029375486','Villamizar','Jaimes','Lincey','Gabriela','lgabriela@uts.edu.co','12345','3214908573','ALUMNO','EK20183065220'),
+('CC','1138740295','Restrepo','Afanador','Oscar','Josué','oscarjosue@uts.edu.co','12345','3226840975','ALUMNO','EK20183028123'),
+
+-- 👉 ANULADOS
+('CC','1095823476','Higuera','Gómez','Yulian','David','yuliandavid@uts.edu.co','12345','0000000000','ALUMNO','EK20183207870'),
+('CC','1114902753','Matiz','Hooker','Julian','Josue','julianmatiz@uts.edu.co','12345','0000000000','ALUMNO','EK20183144329');
+
+
+INSERT INTO examenes (usuario_id, total, anulado, comunica, razcuant, lectcrit, compciud, ingles, proyingen, pcientifico, disensoft, escalaingles)
+VALUES
+(3, 200, FALSE, 128, 182, 202, 206, 183, 185, 160, 197, 'B1'),
+(4, 165, FALSE, 125, 151, 179, 163, 205, 182, 144, 136, 'B2'),
+
+-- Desde aquí siguen tus 34 estudiantes (IDs 5 → 36)
+(5,164,FALSE,159,172,182,142,165,167,132,148,'A2'),
+(6,160,FALSE,146,199,157,149,147,174,127,171,'A2'),
+(7,160,FALSE,198,153,147,157,146,168,114,160,'A2'),
+(8,157,FALSE,179,172,158,140,136,128,121,142,'A1'),
+(9,153,FALSE,115,152,159,172,165,142,118,119,'A2'),
+(10,151,FALSE,132,123,125,169,204,173,127,171,'B2'),
+(11,150,FALSE,86,187,160,171,148,162,125,142,'A2'),
+(12,150,FALSE,175,149,145,158,125,162,76,125,'A1'),
+(13,149,FALSE,209,143,117,129,147,137,125,136,'A2'),
+(14,146,FALSE,93,183,155,164,133,174,130,154,'A1'),
+(15,141,FALSE,125,157,138,135,152,176,128,165,'A2'),
+(16,141,FALSE,150,136,145,150,126,148,129,131,'A1'),
+(17,140,FALSE,128,146,146,132,147,130,110,125,'A2'),
+(18,139,FALSE,129,138,148,146,135,109,107,131,'A1'),
+(19,138,FALSE,153,123,127,147,140,145,143,160,'A1'),
+(20,137,FALSE,166,157,124,100,140,100,105,113,'A1'),
+(21,134,FALSE,165,137,136,118,116,146,122,154,'A0'),
+(22,133,FALSE,139,93,168,150,114,102,123,94,'A0'),
+(23,132,FALSE,116,166,136,104,140,158,125,154,'A1'),
+(24,131,FALSE,149,123,129,121,131,101,102,165,'A1'),
+(25,130,FALSE,127,147,134,111,131,65,112,94,'A1'),
+(26,129,FALSE,96,162,114,131,144,122,112,131,'A1'),
+(27,126,FALSE,81,134,126,149,139,127,136,142,'A1'),
+(28,125,FALSE,124,135,108,92,165,132,104,131,'A2'),
+(29,124,FALSE,131,131,107,88,162,136,112,148,'A2'),
+(30,122,FALSE,166,113,113,112,106,135,117,119,'A0'),
+(31,122,FALSE,119,125,137,107,123,83,104,119,'A1'),
+(32,114,FALSE,95,120,151,86,119,149,103,119,'A0'),
+(33,113,FALSE,109,105,104,103,142,102,135,80,'A1'),
+(34,107,FALSE,128,81,107,102,119,130,111,125,'A0'),
+(35,106,FALSE,134,96,92,110,97,83,107,119,'A0'),
+(36,96,FALSE,0,117,122,105,137,157,96,131,'A1'),
+
+-- ANULADOS
+(37,0,TRUE,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL),
+(38,0,TRUE,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL);
